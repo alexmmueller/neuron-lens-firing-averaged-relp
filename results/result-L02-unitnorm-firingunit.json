@@ -1,0 +1,169 @@
+{
+  "layer": 2,
+  "device": "mps",
+  "elapsed_s": 84.3097870349884,
+  "extension_formula": "0.5 * (mean(v/g) * gate + mean(p*silu(g)) * up); raw gamma-folded rows; mean over valid top firings",
+  "validity_rule": {
+    "abs_g_min": 1e-06,
+    "require": [
+      "finite_g",
+      "finite_v",
+      "v_positive_signed"
+    ]
+  },
+  "eligible_rows": 6855,
+  "background_fallbacks_up_only": 0,
+  "positive_lobe_fills_heuristic_placeholder": 2553,
+  "valid_firing_counts": {
+    "min": 0,
+    "median": 64,
+    "max": 64
+  },
+  "per_candidate_metrics": {
+    "up_only": {
+      "modal_token_percentile": 69.71164345741272,
+      "top64_raw_coverage": 0.22523705324580598,
+      "top64_z_coverage": 0.09482129832239242
+    },
+    "heuristic": {
+      "modal_token_percentile": 33.754995465278625,
+      "top64_raw_coverage": 0.06827133479212254,
+      "top64_z_coverage": 0.10051057622173595
+    },
+    "negative_heuristic": {
+      "modal_token_percentile": 66.24404191970825,
+      "top64_raw_coverage": 0.10094821298322393,
+      "top64_z_coverage": 0.011816192560175055
+    },
+    "firing_averaged_relp": {
+      "modal_token_percentile": 60.46497821807861,
+      "top64_raw_coverage": 0.07731582786287382,
+      "top64_z_coverage": 0.011524434719183078
+    }
+  },
+  "per_candidate_config": {
+    "up_only": {
+      "k": 64,
+      "chunk": 256,
+      "sample_size": 1500,
+      "seed": 2,
+      "percentile_dtype": "float32",
+      "topk_dtype": "float16",
+      "moments_dtype": "float32",
+      "eligible_poles": 6855
+    },
+    "heuristic": {
+      "k": 64,
+      "chunk": 256,
+      "sample_size": 1500,
+      "seed": 2,
+      "percentile_dtype": "float32",
+      "topk_dtype": "float16",
+      "moments_dtype": "float32",
+      "eligible_poles": 6855
+    },
+    "negative_heuristic": {
+      "k": 64,
+      "chunk": 256,
+      "sample_size": 1500,
+      "seed": 2,
+      "percentile_dtype": "float32",
+      "topk_dtype": "float16",
+      "moments_dtype": "float32",
+      "eligible_poles": 6855
+    },
+    "firing_averaged_relp": {
+      "k": 64,
+      "chunk": 256,
+      "sample_size": 1500,
+      "seed": 2,
+      "percentile_dtype": "float32",
+      "topk_dtype": "float16",
+      "moments_dtype": "float32",
+      "eligible_poles": 6855
+    }
+  },
+  "paired_vs_up_only": {
+    "heuristic": {
+      "raw_coverage_delta": -0.15696571845368346,
+      "z_coverage_delta": 0.0056892778993435445
+    },
+    "negative_heuristic": {
+      "raw_coverage_delta": -0.12428884026258205,
+      "z_coverage_delta": -0.08300510576221735
+    },
+    "firing_averaged_relp": {
+      "raw_coverage_delta": -0.14792122538293218,
+      "z_coverage_delta": -0.08329686360320934
+    }
+  },
+  "provenance": {
+    "code_revision": "f6db22579cf66eedd231459b285086dd1dd18ac5",
+    "artifacts": [
+      {
+        "repo": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "repo_type": "model",
+        "filename": "model-00001-of-00005.safetensors",
+        "size": 3996250744,
+        "sha256": null
+      },
+      {
+        "repo": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "repo_type": "model",
+        "filename": "config.json",
+        "size": 728,
+        "sha256": null
+      },
+      {
+        "repo": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "repo_type": "model",
+        "filename": "tokenizer.json",
+        "size": 11422654,
+        "sha256": null
+      },
+      {
+        "repo": "Qwen/Qwen3-8B",
+        "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+        "repo_type": "model",
+        "filename": "tokenizer_config.json",
+        "size": 9732,
+        "sha256": null
+      },
+      {
+        "repo": "stdlogits/rs-lenses",
+        "revision": "27d75b156e80c34100ecbb25f83ebb60dd4870e7",
+        "repo_type": "model",
+        "filename": "qwen3-8b/s-lens/mid.pt",
+        "size": 2415928335,
+        "sha256": null
+      },
+      {
+        "repo": "stdlogits/neuron-lens",
+        "revision": "e31e1f9c85d727acc835166e5855a0e3b9d35e76",
+        "repo_type": "dataset",
+        "filename": "qwen3-8b/token_counts.pt",
+        "size": 6069264,
+        "sha256": null
+      },
+      {
+        "repo": "stdlogits/neuron-lens",
+        "revision": "e31e1f9c85d727acc835166e5855a0e3b9d35e76",
+        "repo_type": "dataset",
+        "filename": "qwen3-8b/neurons/acts/L02.parquet",
+        "size": 16454027,
+        "sha256": null
+      }
+    ],
+    "artifact_root": "/Users/amm/Hermes-Workspace/neuron-basis-research-screen/local-baseline-pilot/artifacts",
+    "device": "mps",
+    "torch_version": "2.11.0",
+    "full_model_instantiated": false,
+    "inference": false,
+    "training": false,
+    "extension_constructed_by_loader": false,
+    "learner_rows_supplied": false
+  }
+}

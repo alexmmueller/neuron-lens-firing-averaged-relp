@@ -1,0 +1,124 @@
+{
+  "layers": [
+    2,
+    1,
+    3
+  ],
+  "device": "mps",
+  "summary": {
+    "2": {
+      "candidate_metrics": {
+        "up_only": {
+          "modal_token_percentile": 69.71164345741272,
+          "top64_raw_coverage": 0.22523705324580598,
+          "top64_z_coverage": 0.09482129832239242
+        },
+        "heuristic": {
+          "modal_token_percentile": 33.754995465278625,
+          "top64_raw_coverage": 0.06827133479212254,
+          "top64_z_coverage": 0.10051057622173595
+        },
+        "negative_heuristic": {
+          "modal_token_percentile": 66.24404191970825,
+          "top64_raw_coverage": 0.10094821298322393,
+          "top64_z_coverage": 0.011816192560175055
+        },
+        "firing_averaged_relp": {
+          "modal_token_percentile": 60.46497821807861,
+          "top64_raw_coverage": 0.07731582786287382,
+          "top64_z_coverage": 0.011524434719183078
+        }
+      },
+      "paired_vs_up_only": {
+        "heuristic": {
+          "raw_coverage_delta": -0.15696571845368346,
+          "z_coverage_delta": 0.0056892778993435445
+        },
+        "negative_heuristic": {
+          "raw_coverage_delta": -0.12428884026258205,
+          "z_coverage_delta": -0.08300510576221735
+        },
+        "firing_averaged_relp": {
+          "raw_coverage_delta": -0.14792122538293218,
+          "z_coverage_delta": -0.08329686360320934
+        }
+      }
+    },
+    "1": {
+      "candidate_metrics": {
+        "up_only": {
+          "modal_token_percentile": 77.59782075881958,
+          "top64_raw_coverage": 0.38484486873508356,
+          "top64_z_coverage": 0.18615751789976134
+        },
+        "heuristic": {
+          "modal_token_percentile": 47.31062054634094,
+          "top64_raw_coverage": 0.15930787589498807,
+          "top64_z_coverage": 0.17004773269689738
+        },
+        "negative_heuristic": {
+          "modal_token_percentile": 52.688419818878174,
+          "top64_raw_coverage": 0.0659307875894988,
+          "top64_z_coverage": 0.010739856801909307
+        },
+        "firing_averaged_relp": {
+          "modal_token_percentile": 44.02914345264435,
+          "top64_raw_coverage": 0.046241050119331745,
+          "top64_z_coverage": 0.0053699284009546535
+        }
+      },
+      "paired_vs_up_only": {
+        "heuristic": {
+          "raw_coverage_delta": -0.22553699284009546,
+          "z_coverage_delta": -0.016109785202863963
+        },
+        "negative_heuristic": {
+          "raw_coverage_delta": -0.3189140811455847,
+          "z_coverage_delta": -0.17541766109785203
+        },
+        "firing_averaged_relp": {
+          "raw_coverage_delta": -0.3386038186157518,
+          "z_coverage_delta": -0.1807875894988067
+        }
+      }
+    },
+    "3": {
+      "candidate_metrics": {
+        "up_only": {
+          "modal_token_percentile": 74.11670684814453,
+          "top64_raw_coverage": 0.31606765327695563,
+          "top64_z_coverage": 0.15785764622973925
+        },
+        "heuristic": {
+          "modal_token_percentile": 30.965763330459595,
+          "top64_raw_coverage": 0.05831571529245948,
+          "top64_z_coverage": 0.14464411557434814
+        },
+        "negative_heuristic": {
+          "modal_token_percentile": 69.03327703475952,
+          "top64_raw_coverage": 0.11187455954897815,
+          "top64_z_coverage": 0.01004228329809725
+        },
+        "firing_averaged_relp": {
+          "modal_token_percentile": 61.249035596847534,
+          "top64_raw_coverage": 0.09425651867512333,
+          "top64_z_coverage": 0.009161381254404511
+        }
+      },
+      "paired_vs_up_only": {
+        "heuristic": {
+          "raw_coverage_delta": -0.25775193798449614,
+          "z_coverage_delta": -0.013213530655391121
+        },
+        "negative_heuristic": {
+          "raw_coverage_delta": -0.20419309372797745,
+          "z_coverage_delta": -0.147815362931642
+        },
+        "firing_averaged_relp": {
+          "raw_coverage_delta": -0.22181113460183227,
+          "z_coverage_delta": -0.14869626497533475
+        }
+      }
+    }
+  }
+}
